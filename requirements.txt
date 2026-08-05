@@ -1,0 +1,14 @@
+streamlit==1.26.0
+PyMuPDF==1.22.5
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+torch==2.2.0
+langchain==0.1.0
+numpy==1.26.4
+python-dotenv==1.0.1
+
+ctransformers==0.17.2    # For local LLM
+pyttsx3                   # Text-to-speech
+sounddevice               # Voice input
+pyaudio                   # Microphone (if needed)
+whispercpp                # Offline speech-to-text
